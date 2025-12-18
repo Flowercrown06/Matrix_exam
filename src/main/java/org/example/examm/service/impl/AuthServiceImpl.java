@@ -19,14 +19,6 @@ public class AuthServiceImpl implements AuthService {
     private final CustomerRepository repository;
     private final JwtUtil jwtUtil;
 
-
-//    @Override
-//    public void signUp(SignUpRequest signUpRequest) {
-//        log.info("ActionLog.signUp.start username:{}",signUpRequest.getUsername());
-//        customerRepository.save(new CustomerEntity(null,signUpRequest.getUsername(),
-//                passwordEncoder.encode(signUpRequest.getPassword()),null,null));
-//        log.info("ActionLog.signUp.end username:{}",signUpRequest.getUsername());
-//    }
     @Override
     public void register(SignUpRequest req) {
 
@@ -41,16 +33,6 @@ public class AuthServiceImpl implements AuthService {
     }
 
 
-//    @Override
-//    public String login(LoginRequest request) {
-//        var customer = customerRepository.findByEmail(request.getUsername()).orElseThrow(() -> new RuntimeException("User not found"));
-//
-//        if (!customer.getPassword().equals(request.getPassword())) {
-//            throw new RuntimeException("Invalid password");
-//        }
-//
-//        return jwtUtil.generateAccessToken(customer.getFirstName());
-//    }
 
     @Override
     public String login(LoginRequest req) {
