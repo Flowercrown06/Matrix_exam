@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ms-user
+  datasource:
+    url: jdbc:postgresql://localhost:5433/security
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8081
